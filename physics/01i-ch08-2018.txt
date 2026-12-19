@@ -504,7 +504,7 @@ A1υ1 = A2υ2
 ماتە وزە	الگاقە الكامنە	Potential energy
 توانا	القدرە	Power
 پەستان	الچغگ	Pressure 
-كردار	إجرا‌و	Process
+كردار	إجرا و	Process
 مووشەك	قژیفە	Projectile  
 كاردانەوە	رد الفعل	Reaction
 لاكێشە	مستگیل	Rectangle
